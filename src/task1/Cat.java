@@ -1,5 +1,6 @@
-package kg.attractor.java.task1;
+package task1;
 
+import java.util.Comparator;
 import java.util.List;
 import java.util.Random;
 import java.util.stream.Collectors;
@@ -60,8 +61,21 @@ final class Cat {
 
     /*********/
 
-    // Ваш код может находится здесь
-    // остальную часть этого файла вы менять не можете
+    public static void sortByBread(List<Cat> cats) {
+        cats.sort(Comparator.comparing(Cat::getBreed));
+    }
+
+    public static void sortByColor(List<Cat> cats) {
+        cats.sort(Comparator.comparing(Cat::getName).thenComparing(Cat::getAge));
+    }
+
+    public static void removeByColor(List<Cat> cats, Color color) {
+        cats.removeIf(cat -> cat.getColor() == color);
+    }
+
+    public static void removeByName(List<Cat> cats) {
+        cats.removeIf(cat -> cat.getName().length() == 5);
+    }
 
     /*********/
 }

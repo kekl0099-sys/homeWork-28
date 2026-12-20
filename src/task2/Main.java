@@ -1,4 +1,6 @@
-package kg.attractor.java.task2;
+package task2;
+
+import java.util.ArrayList;
 
 public class Main {
 
@@ -7,8 +9,8 @@ public class Main {
         // Я Misty. Я прыгаю!
         // Я Tibbles. Я сплю!
         // Я Ginger. Я кушаю!
-        // для решения примените лямбда-выражения, 
-        
+        // для решения примените лямбда-выражения,
+
         // каждый кот должен уметь выполнять что-то своё
         var cats = new ArrayList<ActiveCat>();
         cats.add(new ActiveCat(???));
