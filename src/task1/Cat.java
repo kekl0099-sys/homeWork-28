@@ -65,7 +65,7 @@ final class Cat {
         cats.sort(Comparator.comparing(Cat::getBreed));
     }
 
-    public static void sortByColor(List<Cat> cats) {
+    public static void sortByName(List<Cat> cats) {
         cats.sort(Comparator.comparing(Cat::getName).thenComparing(Cat::getAge));
     }
 

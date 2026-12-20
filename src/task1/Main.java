@@ -7,10 +7,22 @@ public class Main {
         var cats = Cat.makeCats(10);
         Printer.print(cats);
 
-        // А сюда добавьте код, который будет сортировать коллекцию котов
-        // используйте лямбда-выражения и ссылки на методы
-        // cats.sort(?);
-        // Printer.print(cats);
+        System.out.println("Сортировка по породе");
+        Cat.sortByBread(cats);
+        Printer.print(cats);
+
+        System.out.println("Сортировка по имени и возрасту");
+        Cat.sortByName(cats);
+        Printer.print(cats);
+
+        System.out.println("Удаление по цвету");
+        Cat.removeByColor(cats, Cat.Color.GINGER);
+        Printer.print(cats);
+
+        System.out.println("Удаление по длине");
+        Cat.removeByName(cats);
+        Printer.print(cats);
+
     }
 
 }
